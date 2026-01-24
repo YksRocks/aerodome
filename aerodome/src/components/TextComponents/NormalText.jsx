@@ -9,11 +9,11 @@ function NormalText({ txt, txtStyle }) {
     <motion.p
       initial="hidden"
       variants={fadeIn}
-      whileInView={"visible"}
-      className={`${txtStyle}`}
-    >
-      {txt}
-    </motion.p>
+      whileInView="visible"
+      className={txtStyle}
+      style={{ textAlign: "justify" }}
+      dangerouslySetInnerHTML={{ __html: txt }}
+    />
   );
 }
 

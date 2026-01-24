@@ -7,6 +7,8 @@ import {
 import { Link } from "react-router-dom";
 
 function Footer() {
+  const currentYear = new Date().getFullYear();
+
   return (
     <div className="w-full h-auto flex flex-col pt-4 justify-center z-[100] p-6 bg-[#0F0F0F] top-0 items-center">
       {/* Navigation Links */}
@@ -14,12 +16,15 @@ function Footer() {
         <Link to="/" className="cursor-pointer">
           Home
         </Link>
-        <Link to="/technology" className="cursor-pointer">
+        {/* <Link to="/products/vnss" className="cursor-pointer">
+          VNSS
+        </Link> */}
+        {/* <Link to="/technology" className="cursor-pointer">
           Technology
-        </Link>
-        <Link to="/portfolio" className="cursor-pointer">
+        </Link> */}
+        {/* <Link to="/portfolio" className="cursor-pointer">
           Portfolio
-        </Link>
+        </Link> */}
 
         <Link to="/team" className="cursor-pointer">
           Team
@@ -34,14 +39,14 @@ function Footer() {
 
       {/* Social Links */}
       <div className="flex pt-4 items-center text-white justify-center gap-4">
-        <a
+        {/* <a
           href="https://www.instagram.com/aerodometechnologies/"
           target="_blank"
           aria-label="Instagram"
           className="hover:text-blue-500 transition-colors flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 bg-[#ffffff0a] rounded-full"
         >
           <InstagramIcon className="w-5 h-5" />
-        </a>
+        </a> */}
         {/* <a
           href="#"
           aria-label="Twitter"
@@ -49,16 +54,16 @@ function Footer() {
         >
           <TwitterIcon className="w-5 h-5" />
         </a> */}
-        <a
+        {/* <a
           href="http://www.youtube.com/@AeroDomeTechnologies"
           target="_blank"
           aria-label="YouTube"
           className="hover:text-blue-500 transition-colors flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 bg-[#ffffff0a] rounded-full"
         >
           <YoutubeIcon className="w-5 h-5" />
-        </a>
+        </a> */}
         <a
-          href="https://www.linkedin.com/company/aerodome-technologies/"
+          href="https://www.linkedin.com/company/vyomic"
           target="_blank"
           aria-label="LinkedIn"
           className="hover:text-blue-500 transition-colors flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 bg-[#ffffff0a] rounded-full"
@@ -69,7 +74,12 @@ function Footer() {
 
       {/* Footer Text */}
       <div className="text-white pt-4 text-center text-[12px] sm:text-[14px]">
-        <p>©️2024 AeroDome || All Right Reserved</p>
+        <p>info@vyomic.space</p>
+      </div>
+      <div className="text-white pt-4 text-center text-[12px] sm:text-[14px]">
+        <p className="text-sm text-white/60 text-center mt-4">
+          © {currentYear} <b>VyomIC</b> &nbsp;|&nbsp; All Rights Reserved &nbsp;|&nbsp; An AeroDome Initiative
+        </p>
       </div>
     </div>
   );

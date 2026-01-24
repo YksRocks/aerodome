@@ -53,33 +53,45 @@ function AboutUs() {
               textColor={"blue"}
               textStyle={""}
             />
-            <Heading txt={"AeroDome"} textStyle={"text-center md:text-left"} />
+            <Heading txt={"VyomIC"} textStyle={"text-center md:text-left"} />
             {/* <ExpandingCard data={cardsData} /> */}
           </div>
           <div className="flex flex-col items-center md:items-start">
             <NormalText
-              txt={
-                "AeroDome was founded in 2023 by three alumni from the Indian Institute of Technology Madras. They previously worked together as part of the core team of Avishkar Hyperloop, a student team at IIT Madras developing hyperloop technologies for the world, and received $1.25M in funding for Avishkar from the Railway Ministry & other corporates. They were among the top three teams globally for hyperloop development."
-              }
+              txt={`VyomIC is the brand identity of AeroDome Technologies for our space initiatives.`}
               txtStyle={"text-white/60 text-center md:text-left"}
             />
+
             <NormalText
-              txt={
-                "AeroDome is an NSRCEL, IIM Bangalore incubated startup, and supported by various top incubators of the country including Deshpande Startups, SSN iFound, and VELTECH TBI. The team consists of brilliant individuals from diverse backgrounds along with seasoned industry experts and top mentors from the startup ecosystem, who advise on both the technology and business front."
-              }
+              txt={`“Vyom,” derived from Sanskrit for space, and “IC,” symbolizing Indian Constellation, together capture our vision of building a next-generation global satellite constellation that empowers a smarter, stronger, and more connected world.`}
+              txtStyle={"mt-3 text-white/60 text-center md:text-left"}
+            />
+
+            <NormalText
+              txt={`AeroDome was founded in 2023 by three alumni of the Indian Institute of Technology Madras, who previously led Avishkar Hyperloop, the premier student team pioneering hyperloop technologies in India. Under their leadership, Avishkar secured $1.25 million in funding from the Ministry of Railways and leading corporations and ranked among the top three hyperloop teams globally. Their efforts contributed to the development of the world’s first and largest academic hyperloop ecosystem, featuring a 422-meter-long hyperloop tube, test track, and vacuum facility.`}
+              txtStyle={"mt-3 text-white/60 text-center md:text-left"}
+            />
+
+            <NormalText
+              txt={`Building on this foundation of innovation, the founders transitioned into the field of drone and swarm technologies, launching commercial operations with a fleet of 60 drones. During this phase, they identified a critical gap in the global GNSS (Global Navigation Satellite System) infrastructure, particularly in terms of precision and security.`}
               txtStyle={"mt-3  text-white/60  text-center md:text-left"}
             />
-            <motion.div
+
+            <NormalText
+              txt={`In response, AeroDome is now developing India’s first and largest private Global PNT (Positioning, Navigation, and Timing) Satellite Constellation, designed to deliver highly accurate and secure PNT services worldwide. The company is backed by a high-caliber team of technologists, seasoned industry experts, and strategic advisors who guide its growth across both technological and business dimensions.`}
+              txtStyle={"mt-3  text-white/60  text-center md:text-left"}
+            />
+            {/* <motion.div
               initial="hidden"
               variants={fadeIn}
               whileInView={"visible"}
               className="mt-5"
             >
               <Button txt={"Contact Us"} link={"/contact-us"} />
-            </motion.div>
+            </motion.div> */}
           </div>
         </div>
-        <div>
+        {/* <div>
           <SubHeading
             txt={"SUPPORTED BY"}
             textCase={false}
@@ -110,7 +122,7 @@ function AboutUs() {
               className="w-1/5 h-10 md:h-14  mx-auto bg-transparent"
             />
           </motion.div>
-        </div>
+        </div> */}
       </div>
     </div>
   );
